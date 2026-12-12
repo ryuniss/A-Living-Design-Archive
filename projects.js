@@ -383,5 +383,105 @@ window.ATLAS_PROJECTS = [
         "caption": "Spatial environment / 00:50"
       }
     ]
+  },
+  {
+    "id": "seven-luck",
+    "title": "Seven Luck Casino Korea",
+    "tags": [
+      "Space",
+      "Experience"
+    ],
+    "visibility": "index"
+  },
+  {
+    "id": "civichon",
+    "title": "CiViChon: City in a Village",
+    "tags": [
+      "Architecture",
+      "Space"
+    ],
+    "visibility": "index"
+  },
+  {
+    "id": "kia-architecture",
+    "title": "기아 아키텍쳐시리즈 디자인 연구",
+    "tags": [
+      "Space",
+      "Research"
+    ],
+    "visibility": "limited"
+  },
+  {
+    "id": "samsung-next-screen",
+    "title": "Samsung — The Next Screen",
+    "tags": [
+      "Technology",
+      "Perception"
+    ],
+    "visibility": "limited"
+  },
+  {
+    "id": "samsung-design-process",
+    "title": "삼성 선행디자인프로세스 발굴 및 제안",
+    "tags": [
+      "Research",
+      "Intelligence"
+    ],
+    "visibility": "limited"
+  },
+  {
+    "id": "keit-strategy",
+    "title": "KEIT 미래디자인 전략 수립 연구",
+    "tags": [
+      "Research",
+      "Strategy"
+    ],
+    "visibility": "limited"
+  },
+  {
+    "id": "future-retail",
+    "title": "Future Retail & Experience Design",
+    "tags": [
+      "Space",
+      "Experience"
+    ],
+    "visibility": "limited"
+  },
+  {
+    "id": "ai-design-studio",
+    "title": "AI Design Studio",
+    "tags": [
+      "Intelligence",
+      "Learning"
+    ],
+    "visibility": "index"
+  },
+  {
+    "id": "ai-design-pedagogy",
+    "title": "AI 기반 디자인 교수학습 방법 개발",
+    "tags": [
+      "Intelligence",
+      "Learning",
+      "Research"
+    ],
+    "visibility": "index"
+  },
+  {
+    "id": "ai-desk-research",
+    "title": "AI Desk Research Workflow",
+    "tags": [
+      "Research",
+      "Intelligence"
+    ],
+    "visibility": "index"
+  },
+  {
+    "id": "generative-ideation-workshop",
+    "title": "Generative AI Ideation Workshop",
+    "tags": [
+      "Learning",
+      "Intelligence"
+    ],
+    "visibility": "index"
   }
 ];
