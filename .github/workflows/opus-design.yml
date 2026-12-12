@@ -20,7 +20,7 @@ jobs:
           DESIGN_DIRECTION: ${{ inputs.direction }}
         run: |
           python - <<'PY'
-          import os,json,urllib.request,pathlib,re
+          import os,json,urllib.request,urllib.error,pathlib,re
           key=os.environ["ANTHROPIC_API_KEY"]
           if not key: raise SystemExit("Missing ANTHROPIC_API_KEY")
           def api(path,data=None):
@@ -34,12 +34,17 @@ jobs:
           source=pathlib.Path("index.html").read_text()
           start=source.index("function atlas(){")
           end=source.index("\nfunction render(){",start)
-          prompt="""Design stage 1 of RYUNIS Spatial Archive: implement ONLY the monochrome architectural network overview, not 3D or eye-level yet. Replace function atlas() with a complete compact JavaScript function, maximum 5000 visible output tokens. Pure white background, black and gray hairline SVG, irregular organic architectural plan cells with double contours and restrained hatching, fine branching curves from shared category hubs, tiny stable project indices, generous editorial whitespace, asymmetric radial composition. Use actual projects and shared category tags only; never invent dates or causal relationships. No particle sphere, color, gradient, glow, generic cards or force graph. Each project cell is keyboard accessible and clickable via pick(p.id); hover/focus highlights its actual shared-category connections and reveals title/year. Keep category and year filters, query matches, pan/zoom and reset. Scope styles to .topology-root and body:has(#stage .topology-root), keep sidebar visible when selected and hidden in overview. Use no external libraries or network requests. Preserve every other function, project data and detail page. Define a deterministic world-space layout of project and hub coordinates in the renderer so a later stage can project the same layout in 3D. Do not implement that later stage now. Return ONLY function atlas(){...}, no markdown. Available globals: projects, palette, aliases, tracks(p), color(t), activeTrack, until, yearOf(p), tag, query, selected, zoom, pan, view, stage, side, el(tag,class,text), svg(tag,attrs,parent,text), button(text,fn,class), pick(id), matches(p), render(), selectTag(t). stage is cleared before each call. User direction: """+os.environ.get("DESIGN_DIRECTION","")
-          payload={"model":model,"max_tokens":16000,"thinking":{"type":"disabled"},"stream":True,"messages":[{"role":"user","content":prompt}]}
+          prompt="""Design stage 1 of RYUNIS Spatial Archive: implement ONLY the monochrome architectural network overview, not 3D or eye-level yet. Replace function atlas() with a complete compact JavaScript function, maximum 3500 visible output tokens. Begin writing the function immediately; do not spend time planning or analyzing alternatives. Pure white background, black and gray hairline SVG, irregular organic architectural plan cells with double contours and restrained hatching, fine branching curves from shared category hubs, tiny stable project indices, generous editorial whitespace, asymmetric radial composition. Use actual projects and shared category tags only; never invent dates or causal relationships. No particle sphere, color, gradient, glow, generic cards or force graph. Each project cell is keyboard accessible and clickable via pick(p.id); hover/focus highlights its actual shared-category connections and reveals title/year. Keep category and year filters, query matches, pan/zoom and reset. Scope styles to .topology-root and body:has(#stage .topology-root), keep sidebar visible when selected and hidden in overview. Use no external libraries or network requests. Preserve every other function, project data and detail page. Define a deterministic world-space layout of project and hub coordinates in the renderer so a later stage can project the same layout in 3D. Do not implement that later stage now. Return ONLY function atlas(){...}, no markdown. Available globals: projects, palette, aliases, tracks(p), color(t), activeTrack, until, yearOf(p), tag, query, selected, zoom, pan, view, stage, side, el(tag,class,text), svg(tag,attrs,parent,text), button(text,fn,class), pick(id), matches(p), render(), selectTag(t). stage is cleared before each call. User direction: """+os.environ.get("DESIGN_DIRECTION","")
+          payload={"model":model,"max_tokens":16000,"thinking":{"type":"adaptive"},"output_config":{"effort":"low"},"stream":True,"messages":[{"role":"user","content":prompt}]}
           req=urllib.request.Request("https://api.anthropic.com/v1/messages",data=json.dumps(payload).encode(),headers={"x-api-key":key,"anthropic-version":"2023-06-01","content-type":"application/json","accept":"text/event-stream"})
           chunks=[]
           res={"content":[],"usage":{},"stop_reason":None}
-          with urllib.request.urlopen(req,timeout=650) as stream:
+          try:
+              stream=urllib.request.urlopen(req,timeout=650)
+          except urllib.error.HTTPError as e:
+              print("API error",e.code,e.read().decode("utf-8",errors="replace")[:2000],flush=True)
+              raise SystemExit(1)
+          with stream:
               for line in stream:
                   if not line.startswith(b"data: "): continue
                   ev=json.loads(line[6:])
