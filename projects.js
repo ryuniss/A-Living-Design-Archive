@@ -483,5 +483,89 @@ window.ATLAS_PROJECTS = [
       "Intelligence"
     ],
     "visibility": "index"
+  },
+  {
+    "id": "pub-error-form",
+    "title": "Error as Form",
+    "year": "2025",
+    "tags": [
+      "Research",
+      "Materiality",
+      "Fabrication"
+    ],
+    "kind": "publication",
+    "summary": "Archives of Design Research · First author",
+    "related": [
+      "error"
+    ]
+  },
+  {
+    "id": "conf-iasdr-2023",
+    "title": "IASDR 2023",
+    "year": "2023",
+    "tags": [
+      "Research"
+    ],
+    "kind": "conference"
+  },
+  {
+    "id": "conf-hci-2025",
+    "title": "HCI Korea 2025",
+    "year": "2025",
+    "tags": [
+      "Research"
+    ],
+    "kind": "conference",
+    "summary": "Poster presentation"
+  },
+  {
+    "id": "award-adr-2026",
+    "title": "한국디자인학회 우수논문상",
+    "year": "2026",
+    "tags": [
+      "Research",
+      "Materiality"
+    ],
+    "kind": "award",
+    "summary": "Error as Form",
+    "related": [
+      "error",
+      "pub-error-form"
+    ]
+  },
+  {
+    "id": "award-seoulforum-2026",
+    "title": "서울포럼 키비주얼 공모전 대상",
+    "year": "2026",
+    "tags": [
+      "Visual Design",
+      "Form"
+    ],
+    "kind": "award",
+    "related": [
+      "core"
+    ]
+  },
+  {
+    "id": "award-starfield-2026",
+    "title": "별마당도서관 제8회 열린 아트 공모전 대상",
+    "year": "2026",
+    "tags": [
+      "Spatial Design",
+      "Materiality"
+    ],
+    "kind": "award",
+    "related": [
+      "strata"
+    ]
+  },
+  {
+    "id": "award-meta-xr",
+    "title": "Meta XR Hub Award",
+    "tags": [
+      "Research",
+      "Interaction"
+    ],
+    "kind": "award"
   }
 ];
