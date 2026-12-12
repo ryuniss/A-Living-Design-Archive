@@ -11,22 +11,21 @@ window.ATLAS_PROJECTS = [
     "summary": "대화로 꺼낸 개인의 꿈을 시각화하고 서로의 꿈 공간을 탐색하는 AI × VR 참여형 예술 플랫폼.",
     "role": "경험 설계 · UI/UX 디자인 · 대화·생성 흐름 설계 · 프로젝트 운영",
     "image": "assets/projects/dreamus-cover.webp",
-    "source": "https://github.com/ryuniss/SAIOUL/blob/main/project_dreamus.html",
     "approach": "Recall(배경과 장면 회상) → Explore(주요 이미지와 감정 구체화) → Connect(자신의 삶과 연결)의 가이드 대화를 설계했다. 기억 대화, 구슬 생성, 360° 가상 전시장 탐색, 세계 진입으로 경험을 연결한다.",
     "question": "꿈을 시각적으로 생성하기 전에, 사용자가 기억과 감정을 떠올리고 자신의 언어로 표현하도록 어떻게 지원할 것인가?",
     "result": "2024 메타버스 예술활동 지원사업 선정(문화체육관광부 · 한국문화예술위원회).",
     "sections": [
       {
         "title": "01 / Project & experience",
-        "body": "AI 대화와 이미지 생성, 360° 가상 전시장 탐색을 연결하는 참여형 예술 플랫폼. 첨부 이미지는 쇼릴 소개 화면이며 영상 자체는 포함되지 않았다.",
+        "body": "AI 대화와 이미지 생성, 360° 가상 전시장 탐색을 연결하는 참여형 예술 플랫폼.",
         "image": "assets/projects/dreamus-01.webp",
-        "caption": "제공된 포트폴리오 · 23 / 31"
+        "caption": "Project & experience"
       },
       {
         "title": "02 / Conversation design",
         "body": "꿈의 장면을 떠올리고 주요 이미지와 감정을 구체화한 뒤 개인의 경험과 연결하는 세 단계 대화 설계.",
         "image": "assets/projects/dreamus-02.webp",
-        "caption": "제공된 포트폴리오 · 26 / 31"
+        "caption": "Conversation design"
       }
     ]
   },
@@ -43,7 +42,6 @@ window.ATLAS_PROJECTS = [
     "summary": "연령성 청각 저하가 있는 상인이 시장 소음 속에서 손님의 얼굴을 바라보며 대화를 이어갈 수 있도록 제안한 투명 대화 보조 인터페이스.",
     "role": "",
     "image": "https://raw.githubusercontent.com/ryuniss/toss-portfolio/main/assets/nunbit/nunbit_intro_poster.jpg",
-    "source": "https://github.com/ryuniss/toss-portfolio/blob/main/nunbit-project/nunbit_v2.html",
     "approach": "화자 위치 안내, 음성 원문과 요약 텍스트를 연결하는 인터랙티브 프로토타입."
   },
   {
@@ -66,37 +64,37 @@ window.ATLAS_PROJECTS = [
         "title": "01 / User need & problem",
         "body": "다음 공간의 움직임, 대상의 반응, 진입 방식을 사전에 파악하도록 설계한다.",
         "image": "assets/projects/meta-01.webp",
-        "caption": "제공된 포트폴리오 · 13 / 31"
+        "caption": "User need & problem"
       },
       {
         "title": "02 / Movement types",
         "body": "신체 1:1 대응, 컨트롤러에 의한 추가 이동·회전, 콘텐츠에 의한 강제 이동·회전의 세 유형.",
         "image": "assets/projects/meta-02.webp",
-        "caption": "제공된 포트폴리오 · 16 / 31"
+        "caption": "Movement types"
       },
       {
         "title": "03 / Classification system",
         "body": "움직임 대응 3유형 × 현실과 유사하거나 다른 행동·반응 2유형: 여섯 가지 게이트 안내 규칙.",
         "image": "assets/projects/meta-03.webp",
-        "caption": "제공된 포트폴리오 · 17 / 31"
+        "caption": "Classification system"
       },
       {
         "title": "04 / Icon anatomy",
         "body": "Base의 색상은 이동을, Reactor와 Actor의 관계 및 모션은 반응과 조작 특성을 예고한다.",
         "image": "assets/projects/meta-04.webp",
-        "caption": "제공된 포트폴리오 · 18 / 31"
+        "caption": "Icon anatomy"
       },
       {
         "title": "05 / Spatial transition",
         "body": "신체 대응 방식에 따라 아바타가 고정 포탈로 들어가거나 포탈이 다가와 시야를 감싸는 전환 구조.",
         "image": "assets/projects/meta-05.webp",
-        "caption": "제공된 포트폴리오 · 20 / 31"
+        "caption": "Spatial transition"
       },
       {
         "title": "06 / Prototype & outcome",
         "body": "Rhythm Ball, Fighter Plane, Fantasy FPS를 통해 서로 다른 콘텐츠에 일관된 시각 언어와 전이 구조를 적용했다.",
         "image": "assets/projects/meta-06.webp",
-        "caption": "제공된 포트폴리오 · 21 / 31"
+        "caption": "Prototype & outcome"
       }
     ]
   },
@@ -126,7 +124,6 @@ window.ATLAS_PROJECTS = [
     "summary": "실습실 안전사고 예방을 위한 가상 작업 환경 및 교육 콘텐츠.",
     "role": "서울대학교 연구과제 · 테이블쏘 VR 교육 콘텐츠 담당",
     "image": "",
-    "source": "https://vimeo.com/890995803/4352e0563e",
     "approach": "위험 요소 안내와 손동작 기반 조작을 통해 사용 절차를 익히도록 설계."
   },
   {
@@ -141,7 +138,6 @@ window.ATLAS_PROJECTS = [
     "summary": "서울포럼 2026의 키비주얼. 빛과 곡선, 파동 구조를 통해 기술·데이터·산업의 연결을 시각화.",
     "role": "키비주얼 디자인",
     "image": "https://raw.githubusercontent.com/ryuniss/SAIOUL/main/assets/seoulforum/00.jpg",
-    "source": "https://github.com/ryuniss/SAIOUL/blob/main/project_seoulforum.html",
     "result": "키비주얼 공모전 대상."
   },
   {
@@ -156,7 +152,6 @@ window.ATLAS_PROJECTS = [
     "summary": "디지털 제작 과정의 변형을 새로운 조형 원리로 해석한 연구.",
     "role": "Archives of Design Research 38(3), 7–22 · 제1저자",
     "image": "https://raw.githubusercontent.com/ryuniss/SAIOUL/main/assets/error/00.jpg",
-    "source": "https://github.com/ryuniss/SAIOUL/blob/main/project_error.html",
     "result": "2026 우수논문상."
   },
   {
@@ -171,7 +166,6 @@ window.ATLAS_PROJECTS = [
     "summary": "종이 레이어와 빛, 관람 위치의 변화로 사유의 축적을 표현한 설치 작품.",
     "role": "",
     "image": "https://raw.githubusercontent.com/ryuniss/SAIOUL/main/assets/strata/cover.jpg",
-    "source": "https://github.com/ryuniss/SAIOUL/blob/main/project_strata.html",
     "result": "별마당도서관 제8회 열린 아트 공모전 대상."
   },
   {
@@ -186,7 +180,6 @@ window.ATLAS_PROJECTS = [
     "summary": "주거 환경과 관계를 맺으며 장소성을 형성하는 공공조형물.",
     "role": "현대건설 협업 공공미술 프로젝트",
     "image": "https://raw.githubusercontent.com/ryuniss/SAIOUL/main/assets/shaa/00.png",
-    "source": "https://github.com/ryuniss/SAIOUL/blob/main/project_shaa.html",
     "result": "송도 힐스테이트 4차 설치."
   },
   {
@@ -203,12 +196,11 @@ window.ATLAS_PROJECTS = [
     "summary": "미니멀 서페이스와 피라미드·역피라미드의 결합을 탐구한 공공미술. 단위 모듈의 기하학과 전체 조형물의 관계를 탐색한다.",
     "role": "",
     "image": "https://raw.githubusercontent.com/ryuniss/SAIOUL/main/assets/meut/00.jpeg",
-    "source": "https://github.com/ryuniss/SAIOUL/blob/main/project_meut.html",
     "sections": [
       {
         "title": "01 / Modular geometry",
-        "body": "첨부 자료에 대해 작가가 설명한 바와 같이, 모델링은 Meut 전체 설치물이 아니라 이를 구성하는 하나의 단위 모듈이다. 모듈의 형상과 결합을 별도로 기록하는 설계 자료로 분류한다.",
-        "caption": "모듈 모델링 원본 이미지 재등록 필요"
+        "body": "전체 설치물을 구성하는 단위 모듈의 형상과 결합 방식을 탐구했다.",
+        "caption": "Modular geometry"
       }
     ]
   },
@@ -223,8 +215,7 @@ window.ATLAS_PROJECTS = [
     ],
     "summary": "과거 발전소를 전기회로처럼 구성해 관람객의 이동과 체류가 공간을 완성하는 체험형 전시.",
     "role": "미디어아트 · 공동 기획 및 운영",
-    "image": "https://raw.githubusercontent.com/ryuniss/SAIOUL/main/assets/welcome/00.png",
-    "source": "https://github.com/ryuniss/SAIOUL/blob/main/project_welcome.html"
+    "image": "https://raw.githubusercontent.com/ryuniss/SAIOUL/main/assets/welcome/00.png"
   },
   {
     "id": "dubai",
@@ -238,7 +229,6 @@ window.ATLAS_PROJECTS = [
     "summary": "유연한 기둥과 수관형 캐노피가 사람의 움직임과 바람에 반응하며, 도심 속 숲의 그늘 같은 쉼을 만드는 설치 프로젝트.",
     "role": "Spatial concept · installation design · pattern language · experience planning",
     "image": "assets/projects/dubai-cover.webp",
-    "source": "https://github.com/ryuniss/SAIOUL/blob/main/project_dubai.html",
     "result": "Dubai Design Week 2023에서 공개. 반응형 기둥과 패턴 캐노피를 통해 도시 광장에 머묾, 통과, 감상의 서로 다른 체류 장면을 만들었다.",
     "question": "사막 도시의 한복판에서, 사람의 움직임에 반응하며 잠시 머물고 쉬어갈 수 있는 그늘 같은 공공 설치를 어떻게 만들 수 있을까?",
     "approach": "UAE의 대표 수종 5종을 분석해 수관 패턴을 추출하고, 높이와 밀도의 그라데이션을 가진 캐노피 필드를 설계했다. 바깥의 낮은 영역에서 안쪽의 높은 영역으로 점진적으로 진입하며 도시에서 숲으로 들어가는 듯한 경험을 유도했다.",
@@ -299,7 +289,6 @@ window.ATLAS_PROJECTS = [
     "summary": "해양 폐기물을 건축 자원으로 재해석한 부유형 미래 주거 디자인.",
     "role": "Design & AI Prompting · 공동 작업",
     "image": "https://raw.githubusercontent.com/ryuniss/SAIOUL/main/assets/space10/00.PNG",
-    "source": "https://github.com/ryuniss/SAIOUL/blob/main/project_space10.html",
     "result": "SPACE10 Resilient Futures 부문 수상작."
   },
   {
@@ -314,7 +303,6 @@ window.ATLAS_PROJECTS = [
     "summary": "지속 가능한 예술과 형태 실험을 결합한 전시 작품.",
     "role": "",
     "image": "https://raw.githubusercontent.com/ryuniss/SAIOUL/main/assets/hass/00.jpg",
-    "source": "https://github.com/ryuniss/SAIOUL/blob/main/project_hass.html",
     "result": "갤러리어스 전시작가 공모 선정."
   },
   {
@@ -328,8 +316,7 @@ window.ATLAS_PROJECTS = [
     ],
     "summary": "의자 디자인 프로젝트. 광주디자인비엔날레 전시 이력.",
     "role": "",
-    "image": "https://raw.githubusercontent.com/ryuniss/SAIOUL/main/assets/verge%20chair/00.jpg",
-    "source": "https://github.com/ryuniss/SAIOUL/blob/main/index.html"
+    "image": "https://raw.githubusercontent.com/ryuniss/SAIOUL/main/assets/verge%20chair/00.jpg"
   },
   {
     "id": "striped",
@@ -342,8 +329,7 @@ window.ATLAS_PROJECTS = [
     ],
     "summary": "FDM 3D 프린팅의 반복적인 선과 빛의 투과성을 탐구한 조명 오브제.",
     "role": "",
-    "image": "https://raw.githubusercontent.com/ryuniss/SAIOUL/main/assets/milan/thumbnail.jpg",
-    "source": "https://github.com/ryuniss/SAIOUL/blob/main/index.html"
+    "image": "https://raw.githubusercontent.com/ryuniss/SAIOUL/main/assets/milan/thumbnail.jpg"
   },
   {
     "id": "thole",
@@ -380,21 +366,21 @@ window.ATLAS_PROJECTS = [
     "sections": [
       {
         "title": "01 / Physical input, virtual response",
-        "body": "슬라이더를 움직이면 입력값에 대응하는 영상 프레임으로 이동한다. 제공된 DS31.py에서는 0–1023의 입력 범위를 최대 52초의 프레임 범위에 매핑한다.",
+        "body": "슬라이더 입력값(0–1023)을 최대 52초 영상의 프레임 위치에 매핑하여 상대적인 스케일을 탐색한다.",
         "image": "assets/projects/scale-01.webp",
-        "caption": "제공된 영상의 5초 프레임"
+        "caption": "Object scale / 00:05"
       },
       {
         "title": "02 / Relative scale",
         "body": "동일한 조형 언어가 사람과의 상대적 크기 관계에 따라 다른 공간적 경험을 드러낸다.",
         "image": "assets/projects/scale-02.webp",
-        "caption": "제공된 영상의 30초 프레임"
+        "caption": "Relative scale / 00:30"
       },
       {
         "title": "03 / From object to spatial environment",
         "body": "영상에서 조형물의 상대적 크기가 확대되며 오브제와 공간 환경의 경계가 변화한다.",
         "image": "assets/projects/scale-03.webp",
-        "caption": "제공된 영상의 50초 프레임"
+        "caption": "Spatial environment / 00:50"
       }
     ]
   }
