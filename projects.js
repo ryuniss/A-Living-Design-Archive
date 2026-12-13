@@ -58,7 +58,7 @@ window.ATLAS_PROJECTS = [
     "image": "assets/projects/meta-cover.webp",
     "approach": "신체·아바타 움직임의 대응 3유형과 행동·반응 2유형을 결합해 6가지 안내 규칙을 설계했다. Base(이동 예고), Reactor(반응 대상), Actor(조작 및 진입 매개체)로 게이트 UI를 구성하고 콘텐츠에 맞춰 전이 시퀀스를 설계했다.",
     "question": "예상한 자극과 실제 경험의 차이. 다음 콘텐츠의 움직임과 행동 특성을 사전에 알기 어려운 기존 평면 홈 화면의 비연속적 이동 구조를 개선하고자 했다.",
-    "result": "Rhythm Ball, Fighter Plane, Fantasy FPS에 적용한 VR 프로토타입 3종을 구현했다. 분류 체계 정립과 게이트 UI, 전환 시퀀스 프로토타입 제작을 주도했다. 효과에 대한 정량적 검증 결과는 제공 자료에 제시되지 않았다.",
+    "result": "Rhythm Ball, Fighter Plane, Fantasy FPS에 적용한 VR 프로토타입 3종을 구현했다. 분류 체계 정립과 게이트 UI, 전환 시퀀스 프로토타입 제작을 주도했다. 효과에 대한 정량적 검증 결과는 제공 자료에 제시되지 않았다. 관련 특허: Patent Allowed · Oct 2026 (KR 10-2024-0075067) · Co-inventor.",
     "sections": [
       {
         "title": "01 / User need & problem",
